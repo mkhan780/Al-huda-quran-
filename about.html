@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Al Huda Online Quran Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background: var(--bg-gradient);
+            padding: 150px 0 80px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .page-header h1 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 3rem;
+        }
+
+        .page-header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img {
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .mv-card {
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: var(--box-shadow);
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .mv-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        @media (max-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Al Huda Logo">
+                <span>Al Huda</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <div class="page-header pattern-bg">
+        <div class="container">
+            <h1 class="fade-in-up">About Al Huda</h1>
+            <p class="fade-in-up" style="transition-delay: 0.1s;">Discover our mission to spread the light of the Quran
+                globally with excellence and sincerity.</p>
+        </div>
+    </div>
+
+    <section class="py-20">
+        <div class="container about-grid">
+            <div class="fade-in-up">
+                <img src="assets/images/study.png" alt="Students studying Quran" class="about-img">
+            </div>
+            <div class="about-text fade-in-up" style="transition-delay: 0.2s;">
+                <h2>Our Story & Legacy</h2>
+                <p>Al Huda Online Quran Academy was founded with a profound vision: to make high-quality, authentic
+                    Islamic and Quranic education accessible to Muslims worldwide, regardless of their geographical
+                    location or busy schedules.</p>
+                <p>We combine traditional teaching methodologies passed down through generations of scholars with
+                    modern, interactive e-learning technologies. Our instructors are deeply vetted, holding authentic
+                    Ijazahs, ensuring that every student receives the highest standard of recitation and tajweed
+                    instruction.</p>
+
+                <div class="mission-vision">
+                    <div class="mv-card">
+                        <h3>Our Mission</h3>
+                        <p>To nurture a lifelong connection with the Quran by providing engaging, accurate, and
+                            accessible online education for students of all ages.</p>
+                    </div>
+                    <div class="mv-card">
+                        <h3>Our Vision</h3>
+                        <p>To be the premier global platform for dynamic Quranic studies, illuminating homes with the
+                            recitation and understanding of Allah's literal words.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border: none; padding-top: 0; text-align: center;">
+                &copy; 2026 Al Huda Online Quran Academy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Al Huda Online Quran Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background: var(--bg-gradient);
+            padding: 150px 0 80px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .page-header h1 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 3rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+        }
+
+        .contact-info-card {
+            background: var(--primary-color);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(3, 49, 46, 0.2);
+        }
+
+        .contact-info-card h3 {
+            color: var(--accent-light);
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            transition: var(--transition);
+            background: #fdfdfd;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+            background: #fff;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Al Huda Logo">
+                <span>Al Huda</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="fade-in-up">Get In Touch</h1>
+            <p class="fade-in-up" style="transition-delay: 0.1s; opacity: 0.9; max-width: 600px; margin: 0 auto;">Have
+                questions or ready to schedule your free trial class? We're here to help.</p>
+        </div>
+    </div>
+
+    <section class="py-20" style="background-color: #f9f9f9;">
+        <div class="container contact-grid">
+            <div class="contact-info-card fade-in-up">
+                <h3>Contact Information</h3>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 5px; font-family: 'Montserrat', sans-serif;">Call Us
+                        </h4>
+                        <p style="opacity: 0.8; margin-bottom: 0;">+1 (234) 567-890</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 5px; font-family: 'Montserrat', sans-serif;">Email Us
+                        </h4>
+                        <p style="opacity: 0.8; margin-bottom: 0;">info@alhudastudy.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 5px; font-family: 'Montserrat', sans-serif;">Operating
+                            Hours</h4>
+                        <p style="opacity: 0.8; margin-bottom: 0;">24/7 Global Support</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form fade-in-up" style="transition-delay: 0.2s;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 25px;">Send Us a Message</h3>
+                <form action="#" method="POST"
+                    onsubmit="event.preventDefault(); alert('Thank you for contacting Al Huda. We will reply shortly!');">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" class="form-control" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" class="form-control" required placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="course">Interest In</label>
+                        <select id="course" class="form-control">
+                            <option>Noorani Qaida</option>
+                            <option>Quran Reading</option>
+                            <option>Advanced Tajweed</option>
+                            <option>Memorization (Hifz)</option>
+                            <option>General Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control" required
+                            placeholder="How can we help you today?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem;">Submit
+                        Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center" style="text-align:center;">
+            <p>&copy; 2026 Al Huda Online Quran Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
